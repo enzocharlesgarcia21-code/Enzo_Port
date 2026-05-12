@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <!-- Edit this portfolio name -->
+      <a href="#home" class="logo">Your Portfolio</a>
+
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#ojt">OJT Experience</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section hero-section">
+      <div class="container hero-content fade-in">
+        <!-- Edit your name, role, and introduction here -->
+        <p class="eyebrow">Hello, I am</p>
+        <h1>Enzo Charles Mendoza</h1>
+        <h2>Software Developer</h2>
+        <p class="hero-text">
+          I create clean, responsive, and user-friendly websites. This portfolio is a simple space
+          where I can share my skills, projects, experience, and certificates.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container fade-in">
+        <div class="about-layout">
+          <div class="about-content">
+            <div class="section-heading">
+              <p class="eyebrow">About Me</p>
+              <h2>Enzo Charles Mendoza</h2>
+              <p class="role-label">Software Developer Intern | IT Student</p>
+            </div>
+
+            <!-- Edit this About Me content as your experience grows -->
+            <div class="about-text">
+              <p>
+                I am Enzo Charles Mendoza, a Bachelor of Science in Information Technology student
+                at the Polytechnic University of the Philippines. I am currently gaining hands-on
+                experience as a Software Developer Intern at Leads Agricultural Products Corporation,
+                where I work on system development, testing, debugging, and improving user interface
+                features.
+              </p>
+              <p>
+                Aside from my internship, I am also working as a Barista at Starbucks Philippines.
+                This role helped me develop strong communication skills, teamwork, attention to
+                detail, problem-solving, and adaptability in a fast-paced environment. It also exposed
+                me to technology-driven systems such as POS and inventory tools.
+              </p>
+              <p>
+                As an aspiring developer, I aim to combine my customer-focused experience with my
+                technical skills to build reliable, simple, and user-centered IT solutions.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-cards">
+            <!-- Edit education details here -->
+            <article class="about-card">
+              <div class="about-card-top">
+                <span class="card-label">Education</span>
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Polytechnic_University_of_the_Philippines.svg"
+                  alt="Polytechnic University of the Philippines logo"
+                  class="company-logo"
+                >
+              </div>
+              <h3>Polytechnic University of the Philippines</h3>
+              <p>Bachelor of Science in Information Technology</p>
+              <span class="small-text">2022 - 2026</span>
+            </article>
+
+            <!-- Edit experience details here -->
+            <article class="about-card">
+              <div class="about-card-top">
+                <span class="card-label">Experience</span>
+                <img
+                  src="images/LOGO1.png"
+                  alt="Leads Agricultural Products Corporation logo"
+                  class="company-logo leads-logo"
+                >
+              </div>
+              <h3>Software Developer Intern</h3>
+              <p>Leads Agricultural Products Corporation</p>
+              <span class="small-text">Feb 2026 - Present</span>
+            </article>
+
+            <article class="about-card">
+              <div class="about-card-top">
+                <span class="card-label">Experience</span>
+                <!-- Replace this image URL with a local Starbucks logo file if you prefer -->
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg"
+                  alt="Starbucks logo"
+                  class="company-logo"
+                >
+              </div>
+              <h3>Barista</h3>
+              <p>Starbucks Philippines</p>
+              <span class="small-text">Oct 2023 - Present</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container fade-in">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>What I can do</h2>
+        </div>
+        <div class="skills-grid">
+          <!-- Edit these skill names -->
+          <div class="skill-card">HTML</div>
+          <div class="skill-card">CSS</div>
+          <div class="skill-card">JavaScript</div>
+          <div class="skill-card">Responsive Design</div>
+          <div class="skill-card">UI/UX Design</div>
+          <div class="skill-card">PHP</div>
+          <div class="skill-card">MySQL</div>
+          <div class="skill-card">GitHub</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container fade-in">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work</h2>
+        </div>
+        <div class="card-grid">
+          <!-- Duplicate or edit these project cards -->
+          <article class="info-card">
+            <h3>Project Title 1</h3>
+            <p>Add a short description of your project here. Mention what it does and what tools you used.</p>
+            <a href="#" class="text-link">View project</a>
+          </article>
+          <article class="info-card">
+            <h3>Project Title 2</h3>
+            <p>Add a short description of your project here. Mention what problem it solves.</p>
+            <a href="#" class="text-link">View project</a>
+          </article>
+          <article class="info-card">
+            <h3>Project Title 3</h3>
+            <p>Add a short description of your project here. Keep it concise and easy to understand.</p>
+            <a href="#" class="text-link">View project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ojt" class="section section-alt">
+      <div class="container fade-in">
+        <div class="section-heading">
+          <p class="eyebrow">OJT Experience</p>
+          <h2>Training background</h2>
+        </div>
+        <div class="timeline">
+          <!-- Edit these OJT details -->
+          <article class="timeline-card">
+            <span class="timeline-date">Month Year - Month Year</span>
+            <h3>Company / Organization Name</h3>
+            <p>Describe your role, tasks, and what you learned during your OJT experience.</p>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-date">Month Year - Month Year</span>
+            <h3>Department / Team Name</h3>
+            <p>Add another experience, task highlight, or achievement here.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="section">
+      <div class="container fade-in">
+        <div class="section-heading">
+          <p class="eyebrow">Certificates</p>
+          <h2>Learning achievements</h2>
+        </div>
+        <div class="card-grid">
+          <!-- Edit certificate titles and details -->
+          <article class="info-card">
+            <h3>Certificate Title 1</h3>
+            <p>Issued by: Organization Name</p>
+            <span class="small-text">Year completed</span>
+          </article>
+          <article class="info-card">
+            <h3>Certificate Title 2</h3>
+            <p>Issued by: Organization Name</p>
+            <span class="small-text">Year completed</span>
+          </article>
+          <article class="info-card">
+            <h3>Certificate Title 3</h3>
+            <p>Issued by: Organization Name</p>
+            <span class="small-text">Year completed</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container fade-in">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let us connect</h2>
+        </div>
+        <p class="section-text">
+          <!-- Edit this contact message -->
+          Feel free to reach out for collaboration, internship opportunities, or project inquiries.
+        </p>
+        <div class="contact-list">
+          <!-- Edit these contact links -->
+          <a href="mailto:enzocharlesgarcia.21@gmail.com">enzocharlesgarcia.21@gmail.com</a>
+          <a href="https://github.com/enzocharlesgarcia21-code" target="_blank" rel="noopener">github.com/enzocharlesgarcia21-code</a>
+          <a href="https://linkedin.com/in/enzo-charles-mendoza" target="_blank" rel="noopener">linkedin.com/in/enzo-charles-mendoza</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <!-- Edit the name in the footer -->
+    <p>&copy; 2026 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
