@@ -19,13 +19,13 @@
       </button>
 
       <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#ojt">OJT Experience</a></li>
-        <li><a href="#certificates">Certificates</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About Me</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#ojt" class="nav-link">OJT Experience</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
     </nav>
   </header>
@@ -82,7 +82,7 @@
 
           <div class="about-cards">
             <!-- Edit education details here -->
-            <article class="about-card">
+            <button class="about-card about-card-btn" data-card-index="0" type="button">
               <div class="about-card-top">
                 <span class="card-label">Education</span>
                 <img
@@ -94,10 +94,11 @@
               <h3>Polytechnic University of the Philippines</h3>
               <p>Bachelor of Science in Information Technology</p>
               <span class="small-text">2022 - 2026</span>
-            </article>
+              <span class="card-arrow">&rarr;</span>
+            </button>
 
             <!-- Edit experience details here -->
-            <article class="about-card">
+            <button class="about-card about-card-btn" data-card-index="1" type="button">
               <div class="about-card-top">
                 <span class="card-label">Experience</span>
                 <img
@@ -109,9 +110,10 @@
               <h3>Software Developer Intern</h3>
               <p>Leads Agricultural Products Corporation</p>
               <span class="small-text">Feb 2026 - Present</span>
-            </article>
+              <span class="card-arrow">&rarr;</span>
+            </button>
 
-            <article class="about-card">
+            <button class="about-card about-card-btn" data-card-index="2" type="button">
               <div class="about-card-top">
                 <span class="card-label">Experience</span>
                 <!-- Replace this image URL with a local Starbucks logo file if you prefer -->
@@ -124,7 +126,8 @@
               <h3>Barista</h3>
               <p>Starbucks Philippines</p>
               <span class="small-text">Oct 2023 - Present</span>
-            </article>
+              <span class="card-arrow">&rarr;</span>
+            </button>
           </div>
         </div>
       </div>
@@ -208,20 +211,45 @@
         <div class="card-grid">
           <!-- Edit certificate titles and details -->
           <article class="info-card">
-            <h3>Certificate Title 1</h3>
+            <div class="about-card-top">
+              <span class="card-label">Certificate</span>
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Polytechnic_University_of_the_Philippines.svg"
+                alt="Polytechnic University of the Philippines logo"
+                class="company-logo"
+              >
+            </div>
+            <h3>Polytechnic University of the Philippines</h3>
             <p>Issued by: Organization Name</p>
             <span class="small-text">Year completed</span>
           </article>
           <article class="info-card">
-            <h3>Certificate Title 2</h3>
+            <div class="about-card-top">
+              <span class="card-label">Certificate</span>
+              <img
+                src="images/LOGO1.png"
+                alt="Leads Agricultural Products Corporation logo"
+                class="company-logo leads-logo"
+              >
+            </div>
+            <h3>Leads Agricultural Product Corporation</h3>
             <p>Issued by: Organization Name</p>
             <span class="small-text">Year completed</span>
           </article>
-          <article class="info-card">
-            <h3>Certificate Title 3</h3>
+          <button class="info-card certificate-card-btn" data-certificate-index="0" type="button">
+            <div class="about-card-top">
+              <span class="card-label">Certificate</span>
+              <img
+                src="https://upload.wikimedia.org/wikipedia/en/d/d3/Starbucks_Corporation_Logo_2011.svg"
+                alt="Starbucks logo"
+                class="company-logo"
+              >
+            </div>
+            <h3>Starbucks Philippines</h3>
             <p>Issued by: Organization Name</p>
             <span class="small-text">Year completed</span>
-          </article>
+            <span class="card-arrow">&rarr;</span>
+          </button>
         </div>
       </div>
     </section>
@@ -250,6 +278,21 @@
     <!-- Edit the name in the footer -->
     <p>&copy; 2026 Your Name. All rights reserved.</p>
   </footer>
+
+  <!-- Modal Popup for Card Images -->
+  <div id="cardModal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-image-container">
+        <button class="modal-nav modal-nav-prev" aria-label="Previous image" style="display: none;">&lt;</button>
+        <img id="modalImage" src="" alt="Card image" class="modal-image">
+        <button class="modal-nav modal-nav-next" aria-label="Next image" style="display: none;">&gt;</button>
+      </div>
+      <div id="imageIndicator" class="image-indicator"></div>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
